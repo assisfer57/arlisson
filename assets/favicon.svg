@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ACL">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#063047"/>
+      <stop offset="1" stop-color="#02131f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f2d27d"/>
+      <stop offset="0.55" stop-color="#d8a64a"/>
+      <stop offset="1" stop-color="#a96f24"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M11 15v-4h4M49 11h4v4M53 49v4h-4M15 53h-4v-4" fill="none" stroke="#d8a64a" stroke-width="1.4" stroke-linecap="round" opacity=".62"/>
+  <text x="32" y="40" text-anchor="middle" fill="url(#gold)" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" letter-spacing="-1.2">ACL</text>
+  <path d="M17 45.5h30" stroke="#d8a64a" stroke-width="1" opacity=".72"/>
+</svg>
